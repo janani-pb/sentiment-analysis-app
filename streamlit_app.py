@@ -162,8 +162,11 @@ else:
     st.markdown("""
     ### How To Use:
     1.Upload a PDF file with product reviews
+                
     2.The app will automatically extract and analyse each review
+                
     3.view sentiment distribution and detailed statistics
+                
     4.downoad results as csv
     
     ### Features:
